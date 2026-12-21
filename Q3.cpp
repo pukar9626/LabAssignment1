@@ -21,7 +21,7 @@ class Book{
     }
 };
 
-int main(){\
+int main(){
     Book b1[3];
     int i;
     string t, a;
