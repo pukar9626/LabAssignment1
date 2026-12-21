@@ -21,7 +21,7 @@ class Book{
     }
 };
 
-int main(){\
+int main(){
     Book b1, b2;
     b1.setData("The Great Gatsby", "F. Scott Fitzgerald", 499);
     b2.setData("To Kill a Mockingbird", "Harper Lee", 599);
